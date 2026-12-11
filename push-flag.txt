@@ -1,1 +1,1 @@
-{"version":"v1.2.23","push":false}
+{"version":"v1.2.23","push":true}
